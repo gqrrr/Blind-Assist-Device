@@ -1,0 +1,146 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "door curtain",
+      "text": "",
+      "points": [
+        [
+          317.2727272727273,
+          6.969696969696997
+        ],
+        [
+          653.6363636363636,
+          337.2727272727273
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          585.4545454545455,
+          364.54545454545456
+        ],
+        [
+          736.969696969697,
+          460.00000000000006
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          499.0909090909091,
+          419.09090909090907
+        ],
+        [
+          658.1818181818182,
+          575.1515151515152
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          388.48484848484856,
+          516.060606060606
+        ],
+        [
+          521.8181818181819,
+          626.6666666666665
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          249.09090909090912,
+          584.2424242424242
+        ],
+        [
+          444.5454545454546,
+          700.9090909090908
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          720.3030303030304,
+          326.6666666666667
+        ],
+        [
+          803.6363636363636,
+          397.87878787878793
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "text": "",
+      "points": [
+        [
+          933.939393939394,
+          253.93939393939394
+        ],
+        [
+          1267.2727272727273,
+          703.939393939394
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "text": "",
+      "points": [
+        [
+          677.8787878787879,
+          450.90909090909093
+        ],
+        [
+          1079.3939393939393,
+          716.060606060606
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "222_45.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

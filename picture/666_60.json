@@ -1,0 +1,61 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "floor",
+      "text": "",
+      "points": [
+        [
+          68.78787878787884,
+          288.7878787878788
+        ],
+        [
+          1121.8181818181818,
+          640.3030303030303
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          114.24242424242429,
+          241.8181818181818
+        ],
+        [
+          962.7272727272727,
+          581.2121212121212
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "text": "",
+      "points": [
+        [
+          71.81818181818187,
+          55.454545454545496
+        ],
+        [
+          1241.5151515151515,
+          220.60606060606068
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "666_60.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

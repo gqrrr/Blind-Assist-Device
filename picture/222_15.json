@@ -1,0 +1,112 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          520.3030303030304,
+          328.1818181818182
+        ],
+        [
+          647.5757575757576,
+          464.54545454545456
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          420.30303030303037,
+          405.45454545454544
+        ],
+        [
+          523.3333333333334,
+          540.3030303030303
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          333.939393939394,
+          482.7272727272728
+        ],
+        [
+          452.1212121212122,
+          603.939393939394
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          205.15151515151518,
+          550.909090909091
+        ],
+        [
+          402.1212121212122,
+          702.4242424242423
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "floor",
+      "text": "",
+      "points": [
+        [
+          767.2727272727273,
+          278.1818181818182
+        ],
+        [
+          1166.0,
+          719.0
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "door curtain",
+      "text": "",
+      "points": [
+        [
+          326.36363636363643,
+          17.57575757575762
+        ],
+        [
+          576.3636363636364,
+          310.00000000000006
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "222_15.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}
