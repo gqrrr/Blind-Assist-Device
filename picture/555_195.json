@@ -1,0 +1,27 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          284.5783132530121,
+          2.1686746987951864
+        ],
+        [
+          1161.6867469879517,
+          349.15662650602405
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "555_195.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

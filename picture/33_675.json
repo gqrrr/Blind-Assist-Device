@@ -1,0 +1,27 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "obstacle",
+      "text": "",
+      "points": [
+        [
+          529.7590361445783,
+          38.915662650602414
+        ],
+        [
+          1058.0722891566265,
+          457.59036144578306
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "33_675.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

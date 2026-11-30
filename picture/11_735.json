@@ -1,0 +1,44 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "door",
+      "text": "",
+      "points": [
+        [
+          296.0240963855422,
+          6.385542168674704
+        ],
+        [
+          562.289156626506,
+          588.3132530120481
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          847.8313253012049,
+          94.33734939759036
+        ],
+        [
+          1081.566265060241,
+          429.27710843373495
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "11_735.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

@@ -4,7 +4,7 @@ import os
 import glob
 #路径
 path=r"D:\挑战杯项目\Blind-Assist-Device\picture"
-classes=["step","floor","door curtain","wall","door","glass door","glass wall","tree","obstacle","grass","railing","corridor"]
+classes=["step","door","obstacle"]
 #遍历json文件
 json_files=glob.glob(os.path.join(path,"*.json"))
 if len(json_files) == 0:

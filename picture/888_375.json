@@ -1,0 +1,31 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "step",
+      "text": "",
+      "points": [
+        [
+          526.7469879518072,
+          609.3975903614457
+        ],
+        [
+          222.53012048192775,
+          715.4216867469879
+        ],
+        [
+          559.277108433735,
+          710.6024096385541
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "polygon",
+      "flags": {}
+    }
+  ],
+  "imagePath": "888_375.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}

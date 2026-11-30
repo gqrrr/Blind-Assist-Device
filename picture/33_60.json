@@ -1,0 +1,44 @@
+{
+  "version": "0.4.43",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "obstacle",
+      "text": "",
+      "points": [
+        [
+          396.0240963855422,
+          79.87951807228917
+        ],
+        [
+          812.289156626506,
+          323.855421686747
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    },
+    {
+      "label": "obstacle",
+      "text": "",
+      "points": [
+        [
+          17.71084337349403,
+          150.96385542168673
+        ],
+        [
+          373.7349397590362,
+          309.39759036144574
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "rectangle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "33_60.jpg",
+  "imageData": null,
+  "imageHeight": 720,
+  "imageWidth": 1280
+}
