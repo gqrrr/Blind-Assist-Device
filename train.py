@@ -6,10 +6,10 @@ if __name__ == '__main__':
     #训练模型
     results = model.train(
         data=r"D:\挑战杯项目\Blind-Assist-Device\My_Dataset\data.yaml",
-        epochs=50, #训练50轮
+        epochs=80, #训练80轮
         imgsz=640, #图片尺寸
         batch=5, #批量大小
-        name='bland_assist', #模型名称
+        name='bland_assist_v2', #模型名称
         device='cpu' #设备
     )
 

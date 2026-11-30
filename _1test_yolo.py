@@ -3,10 +3,10 @@ from ultralytics import YOLO
 import cv2
 
 #创建模型
-model = YOLO('yolov8n.pt')
+model= YOLO(r"D:\挑战杯项目\Blind-Assist-Device\runs\detect\bland_assist_v2\weights\best.pt")
 
 #调用摄像头
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture(1)
 
 if not cap.isOpened():
     print("无法打开摄像头")
