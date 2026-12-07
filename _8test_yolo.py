@@ -17,7 +17,8 @@ except Exception as e:
     ser=None
 
 #创建模型
-model= YOLO(r"D:\挑战杯项目\Blind-Assist-Device\runs\detect\bland_assist_v2\weights\best.pt")
+model= YOLO(r"D:\挑战杯项目\Blind-Assist-Device\runs\detect\bland_assist_v3\weights\best.pt"
+            )
 model_general=YOLO('yolov8n.pt')
 
 #调用摄像头
@@ -96,6 +97,16 @@ while True:
             if name == 'step':
                 Send_message = '6'
                 display_text = 'DANGER:step!'
+                box_color = (0, 0, 255)  # 红色
+                break
+            if name == 'obstacle':
+                Send_message = '7'
+                display_text = 'DANGER:obstacle!'
+                box_color = (0, 0, 255)  # 红色
+                break
+            if name == 'door':
+                Send_message = '8'
+                display_text = 'DANGER:door!'
                 box_color = (0, 0, 255)  # 红色
                 break
 
