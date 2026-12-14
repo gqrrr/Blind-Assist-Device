@@ -22,7 +22,7 @@ model= YOLO(r"D:\挑战杯项目\Blind-Assist-Device\runs\detect\bland_assist_v3
 model_general=YOLO('yolov8n.pt')
 
 #调用摄像头
-cap=cv2.VideoCapture(0)
+cap=cv2.VideoCapture()
 if not cap.isOpened():
     print("无法打开摄像头")
     exit()

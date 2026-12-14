@@ -75,12 +75,6 @@ int main(void)
 				  //冷却
 			    speak_timer=200;
 				}
-				else if(pc_danger_flag==1)
-				{
-					SYN6288_Speak("[v1]前方有人请注意");
-				  //冷却
-			    speak_timer=200;
-				}
 				else if(pc_danger_flag==2)
 				{
 					SYN6288_Speak("[v1]前方有辆车请绕行");
